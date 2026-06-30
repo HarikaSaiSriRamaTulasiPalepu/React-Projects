@@ -1,0 +1,50 @@
+[
+    {
+        "id": 101,
+        "name": "Ajay",
+        "roll": "22A91A0501",
+        "phone": "9876543210",
+        "status": "Present",
+        "gender": "Male"
+    },
+    {
+        "id": 102,
+        "name": "Rahul",
+        "roll": "22A91A0502",
+        "phone": "9876543211",
+        "status": "Absent",
+        "gender": "Male"
+    },
+    {
+        "id": 103,
+        "name": "Kiran",
+        "roll": "22A91A0503",
+        "phone": "9876543212",
+        "status": "Present",
+        "gender": "Male"
+    },
+    {
+        "id": 104,
+        "name": "Sai",
+        "roll": "22A91A0504",
+        "phone": "9876543213",
+        "status": "Absent",
+        "gender": "Male"
+    },
+    {
+        "id": 105,
+        "name": "Anjali",
+        "roll": "22A91A0505",
+        "phone": "9876543214",
+        "status": "Present",
+        "gender": "Female"
+    },
+    {
+        "id": 106,
+        "name": "Vikram",
+        "roll": "22A91A0506",
+        "phone": "9876543215",
+        "status": "Absent",
+        "gender": "Male"
+    }
+]

@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Input Types Example</title>
+
+  <style>
+    body{
+      font-family: Arial;
+      background: #111;
+      color: white;
+      text-align: center;
+      padding-top: 50px;
+    }
+
+    input{
+      width: 250px;
+      padding: 12px;
+      margin: 10px;
+      border-radius: 10px;
+      border: none;
+      outline: none;
+      font-size: 16px;
+    }
+
+    button{
+      padding: 12px 25px;
+      border: none;
+      border-radius: 10px;
+      background: cyan;
+      font-size: 16px;
+      cursor: pointer;
+      font-weight: bold;
+    }
+
+    .box{
+      background: #222;
+      width: 350px;
+      margin: auto;
+      padding: 30px;
+      border-radius: 20px;
+    }
+
+    h2{
+      color: cyan;
+    }
+  </style>
+</head>
+<body>
+
+  <div class="box">
+
+    <h2>Input Types Example</h2>
+
+    <!-- Text Only -->
+    <input type="text" id="name" placeholder="Enter Name">
+
+    <br>
+
+    <!-- Number Only -->
+    <input type="number" id="age" placeholder="Enter Age">
+
+    <br>
+
+    <!-- Mixed Text + Number -->
+    <input type="text" id="userid" placeholder="Enter User ID">
+
+    <br><br>
+
+    <button onclick="showData()">Submit</button>
+
+    <h3 id="output"></h3>
+
+  </div>
+
+  <script>
+
+    function showData(){
+
+      let name = document.getElementById("name").value;
+
+      let age = document.getElementById("age").value;
+
+      let userid = document.getElementById("userid").value;
+
+      document.getElementById("output").innerHTML =
+      `
+      Name: ${name} <br>
+      Age: ${age} <br>
+      User ID: ${userid}
+      `;
+    }
+
+  </script>
+
+</body>
+</html>
